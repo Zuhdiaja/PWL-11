@@ -5,6 +5,7 @@ TI - 2F
 
 ## JOBSHEET – RESTful API
 
+## Praktikum 1: Membuat autentikasi token pada RESTful API
 ## langkah-langkah
 
 1. buat proyek baru PWL-11<br>
@@ -68,4 +69,41 @@ mendapatkan skema migration.<br>
 19. mendapatkan balasan pesan “Tokens revoked” berarti anda telah berhasil<br>
 ![alt text](imgjobhseet/api22.png)
 
-20
+
+## Praktikum 2: CRUD dalam RESTful API
+# Langkah-Langkah
+
+1. Buatlah migration untuk mendefinisikan tabel todos<br>
+![alt text](imgjobhseet/api23.png)
+
+2. Lengkapi fungsi up pada migration todos<br>
+![alt text](imgjobhseet/api24.png)
+
+3. Buatlah controller dan model untuk melayani CRUD data todo dari seorang user.
+![alt text](imgjobhseet/api25.png)
+
+4. definisi relasi dengan model User<br>
+![alt text](imgjobhseet/api26.png)
+
+5. buatlah custom request dan Ubah parent/base class dari TodoRequest menjadi ApiRequest<br>
+![alt text](imgjobhseet/api27.png)
+
+6. Lengkapi fungsi authorize sehingga hanya bisa mengijinkan request dan rules<br>
+![alt text](imgjobhseet/api28.png)
+
+7. modifikasi penanganan exception untuk mengembalikan respon json jika pemanggilan dilakukan pada API.<br>
+![alt text](imgjobhseet/api29.png)
+
+8. Lengkapi proses untuk melakukan CRUD pada resource Todo.<br>
+![alt text](imgjobhseet/api30.png)
+![alt text](imgjobhseet/api31.png)
+
+9. Tambahkan route resource pada route/api.php<br>
+![alt text](imgjobhseet/api32.png)
+
+10. testing postman todos<br>
+List   : ![alt text](imgjobhseet/api33.png)<br>
+Add    : ![alt text](imgjobhseet/api34.png)<br>
+Get    : ![alt text](imgjobhseet/api35.png)<br>
+Update : ![alt text](imgjobhseet/api36.png)<br>
+Delete : ![alt text](imgjobhseet/api37.png)<br>
